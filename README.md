@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.png">
-    <img alt="LLM Energy Attribution" src="assets/logo-light.png" width=55%>
+    <img alt="LLM Energy Attribution" src="assets/logo-light.png" width=70%>
   </picture>
 </p>
 
