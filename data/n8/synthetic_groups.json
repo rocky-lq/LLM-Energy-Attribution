@@ -1,0 +1,67 @@
+[
+  {
+    "group_id": "g00",
+    "request_ids": [
+      "synthetic_000073",
+      "synthetic_000068",
+      "synthetic_000016",
+      "synthetic_000029",
+      "synthetic_000071",
+      "synthetic_000060",
+      "synthetic_000045",
+      "synthetic_000022"
+    ]
+  },
+  {
+    "group_id": "g01",
+    "request_ids": [
+      "synthetic_000017",
+      "synthetic_000035",
+      "synthetic_000021",
+      "synthetic_000019",
+      "synthetic_000052",
+      "synthetic_000057",
+      "synthetic_000046",
+      "synthetic_000034"
+    ]
+  },
+  {
+    "group_id": "g02",
+    "request_ids": [
+      "synthetic_000043",
+      "synthetic_000047",
+      "synthetic_000063",
+      "synthetic_000040",
+      "synthetic_000067",
+      "synthetic_000024",
+      "synthetic_000009",
+      "synthetic_000020"
+    ]
+  },
+  {
+    "group_id": "g03",
+    "request_ids": [
+      "synthetic_000002",
+      "synthetic_000065",
+      "synthetic_000026",
+      "synthetic_000041",
+      "synthetic_000042",
+      "synthetic_000074",
+      "synthetic_000030",
+      "synthetic_000000"
+    ]
+  },
+  {
+    "group_id": "g04",
+    "request_ids": [
+      "synthetic_000014",
+      "synthetic_000066",
+      "synthetic_000051",
+      "synthetic_000003",
+      "synthetic_000039",
+      "synthetic_000032",
+      "synthetic_000036",
+      "synthetic_000062"
+    ]
+  }
+]

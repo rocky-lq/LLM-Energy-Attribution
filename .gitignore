@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Downloaded corpora, measurements, results and figures
+datasets/
+runs/
+results/
+figures/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

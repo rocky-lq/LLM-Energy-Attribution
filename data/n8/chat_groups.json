@@ -1,0 +1,67 @@
+[
+  {
+    "group_id": "g00",
+    "request_ids": [
+      "chat_000077",
+      "chat_000058",
+      "chat_000011",
+      "chat_000049",
+      "chat_000013",
+      "chat_000051",
+      "chat_000018",
+      "chat_000054"
+    ]
+  },
+  {
+    "group_id": "g01",
+    "request_ids": [
+      "chat_000056",
+      "chat_000076",
+      "chat_000007",
+      "chat_000014",
+      "chat_000021",
+      "chat_000022",
+      "chat_000063",
+      "chat_000048"
+    ]
+  },
+  {
+    "group_id": "g02",
+    "request_ids": [
+      "chat_000064",
+      "chat_000003",
+      "chat_000039",
+      "chat_000036",
+      "chat_000044",
+      "chat_000031",
+      "chat_000016",
+      "chat_000019"
+    ]
+  },
+  {
+    "group_id": "g03",
+    "request_ids": [
+      "chat_000071",
+      "chat_000072",
+      "chat_000034",
+      "chat_000030",
+      "chat_000068",
+      "chat_000050",
+      "chat_000046",
+      "chat_000073"
+    ]
+  },
+  {
+    "group_id": "g04",
+    "request_ids": [
+      "chat_000006",
+      "chat_000026",
+      "chat_000055",
+      "chat_000074",
+      "chat_000079",
+      "chat_000066",
+      "chat_000008",
+      "chat_000037"
+    ]
+  }
+]

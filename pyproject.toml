@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jouleshare"
+version = "1.0.0"
+description = "Request-level energy attribution for batched LLM serving"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Qi Luo"},
+    {name = "Kunlin Li"},
+    {name = "Ziwen Wang"},
+    {name = "Dongsheng Wang"},
+    {name = "Yun Chen"},
+]
+dependencies = []
+
+[project.optional-dependencies]
+# GPU measurement, with the versions used in the paper (CUDA 12.4)
+gpu = ["vllm==0.8.2", "torch==2.6.0", "transformers==4.51.3", "nvidia-ml-py"]
+# figures drawn by analysis/figures.py
+analysis = ["matplotlib"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2608.00026"
+Repository = "https://github.com/rocky-lq/LLM-Energy-Attribution"
+
+[tool.setuptools.packages.find]
+where = ["src"]

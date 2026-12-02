@@ -1,0 +1,67 @@
+[
+  {
+    "group_id": "g00",
+    "request_ids": [
+      "longbench_000004",
+      "longbench_000028",
+      "longbench_000027",
+      "longbench_000036",
+      "longbench_000023",
+      "longbench_000057",
+      "longbench_000062",
+      "longbench_000018"
+    ]
+  },
+  {
+    "group_id": "g01",
+    "request_ids": [
+      "longbench_000040",
+      "longbench_000078",
+      "longbench_000042",
+      "longbench_000013",
+      "longbench_000048",
+      "longbench_000021",
+      "longbench_000022",
+      "longbench_000070"
+    ]
+  },
+  {
+    "group_id": "g02",
+    "request_ids": [
+      "longbench_000075",
+      "longbench_000073",
+      "longbench_000017",
+      "longbench_000046",
+      "longbench_000002",
+      "longbench_000019",
+      "longbench_000038",
+      "longbench_000033"
+    ]
+  },
+  {
+    "group_id": "g03",
+    "request_ids": [
+      "longbench_000014",
+      "longbench_000030",
+      "longbench_000079",
+      "longbench_000072",
+      "longbench_000034",
+      "longbench_000012",
+      "longbench_000067",
+      "longbench_000020"
+    ]
+  },
+  {
+    "group_id": "g04",
+    "request_ids": [
+      "longbench_000058",
+      "longbench_000032",
+      "longbench_000005",
+      "longbench_000009",
+      "longbench_000071",
+      "longbench_000054",
+      "longbench_000060",
+      "longbench_000010"
+    ]
+  }
+]

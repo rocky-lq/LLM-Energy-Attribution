@@ -1,0 +1,44 @@
+[
+  {
+    "group_id": "g00",
+    "request_ids": [
+      "synthetic_000073",
+      "synthetic_000044",
+      "synthetic_000068",
+      "synthetic_000072",
+      "synthetic_000016",
+      "synthetic_000064",
+      "synthetic_000029",
+      "synthetic_000006",
+      "synthetic_000071",
+      "synthetic_000049",
+      "synthetic_000060",
+      "synthetic_000001",
+      "synthetic_000045",
+      "synthetic_000025",
+      "synthetic_000022",
+      "synthetic_000018"
+    ]
+  },
+  {
+    "group_id": "g01",
+    "request_ids": [
+      "synthetic_000017",
+      "synthetic_000059",
+      "synthetic_000035",
+      "synthetic_000013",
+      "synthetic_000021",
+      "synthetic_000037",
+      "synthetic_000019",
+      "synthetic_000007",
+      "synthetic_000052",
+      "synthetic_000055",
+      "synthetic_000057",
+      "synthetic_000054",
+      "synthetic_000046",
+      "synthetic_000079",
+      "synthetic_000034",
+      "synthetic_000011"
+    ]
+  }
+]

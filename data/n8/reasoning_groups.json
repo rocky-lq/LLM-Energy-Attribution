@@ -1,0 +1,67 @@
+[
+  {
+    "group_id": "g00",
+    "request_ids": [
+      "reasoning_000063",
+      "reasoning_000024",
+      "reasoning_000014",
+      "reasoning_000042",
+      "reasoning_000067",
+      "reasoning_000061",
+      "reasoning_000078",
+      "reasoning_000041"
+    ]
+  },
+  {
+    "group_id": "g01",
+    "request_ids": [
+      "reasoning_000009",
+      "reasoning_000046",
+      "reasoning_000075",
+      "reasoning_000076",
+      "reasoning_000020",
+      "reasoning_000006",
+      "reasoning_000045",
+      "reasoning_000019"
+    ]
+  },
+  {
+    "group_id": "g02",
+    "request_ids": [
+      "reasoning_000039",
+      "reasoning_000033",
+      "reasoning_000013",
+      "reasoning_000043",
+      "reasoning_000018",
+      "reasoning_000040",
+      "reasoning_000072",
+      "reasoning_000073"
+    ]
+  },
+  {
+    "group_id": "g03",
+    "request_ids": [
+      "reasoning_000004",
+      "reasoning_000037",
+      "reasoning_000022",
+      "reasoning_000021",
+      "reasoning_000029",
+      "reasoning_000002",
+      "reasoning_000036",
+      "reasoning_000007"
+    ]
+  },
+  {
+    "group_id": "g04",
+    "request_ids": [
+      "reasoning_000030",
+      "reasoning_000032",
+      "reasoning_000071",
+      "reasoning_000079",
+      "reasoning_000003",
+      "reasoning_000038",
+      "reasoning_000012",
+      "reasoning_000066"
+    ]
+  }
+]
